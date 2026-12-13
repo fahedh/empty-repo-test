@@ -1,0 +1,17 @@
+{
+  "milestone": "first-page",
+  "checks": {
+    "first-page-opens": {
+      "test": "first-page-opens: home and file show the heading and labelled button",
+      "file": "tests/first-page.spec.mjs"
+    },
+    "first-page-keyboard": {
+      "test": "first-page-keyboard: Tab focuses the button and Enter and Space activate it",
+      "file": "tests/first-page.spec.mjs"
+    },
+    "first-page-screens": {
+      "test": "first-page-screens: phone and desktop fit without horizontal scrolling",
+      "file": "tests/first-page.spec.mjs"
+    }
+  }
+}
